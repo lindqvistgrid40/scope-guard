@@ -1,2 +1,5 @@
 # scope-guard
-Lightweight SQL utilities and helpers (scope-guard)
+
+Lightweight `SQL` utilities maintained by @lindqvistgrid40.
+
+- Focus: Building real-time collaboration tools and WebSocket backends.
